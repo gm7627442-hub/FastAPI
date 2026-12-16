@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-app = FastAPI(title="Homework App")
+app = FastAPI(title="Homework App 2")
 
 
 class UserIn(BaseModel):
